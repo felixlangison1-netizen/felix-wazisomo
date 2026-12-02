@@ -1,0 +1,9 @@
+{
+  "name": "TALITHA TV",
+  "description": "A cinematic video platform for reels, live streams, and sharing vertical content.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
